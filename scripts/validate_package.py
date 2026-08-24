@@ -9,11 +9,14 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = (
     "SKILL.md",
+    "CHANGELOG.md",
     "agents/openai.yaml",
     "references/accounts.md",
     "references/daily-sop.md",
     "references/pain-and-claims.md",
     "references/platform-output.md",
+    "references/douyin-6grid-image-prompts.md",
+    "scripts/validate_package.py",
 )
 
 

@@ -1,0 +1,39 @@
+# Changelog
+
+本文件记录 `wuxing-nutrition-four-account-content` 的可见行为和配套文件变化。
+
+## [Unreleased]
+
+- 后续变更记录于此区块，发布新版本时移入对应版本号。
+
+## [1.3.0] - 2026-08-24
+
+### Added
+
+- 增加互动优先硬门：成稿必须同时具备停留理由、完播结构、点赞价值、评论分歧和关注理由。
+- 增加口播、六图和长内容的差异化互动结构要求。
+- 增加发布后按停留、完播、点赞、评论、收藏分享和关注转化分层复盘的规则。
+- 增加中年人物视觉年龄锚点，降低生图模型把周叔和兰姐生成得过老的风险。
+
+### Changed
+
+- 四个账号建议年龄统一下调 5 岁：阿凯 23-27 岁、周叔 37-43 岁、满满 21-25 岁、兰姐 37-43 岁。
+- README 和包结构校验与当前文件结构同步。
+
+## [1.2.0] - 2026-08-22
+
+### Added
+
+- 增加动态场景生成规则、四账号场景差异化和连续场景约束。
+
+## [1.1.0] - 2026-08-22
+
+### Added
+
+- 增加四账号差异化内容支柱、真人生活化表达和批次终检规则。
+- 增加抖音六图图文的连续场景、生图提示词和平台输出约束。
+
+[Unreleased]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.2.0...v1.3.0
+[1.2.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.1.0...v1.2.0
+[1.1.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/releases/tag/v1.1.0

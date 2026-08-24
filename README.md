@@ -12,7 +12,7 @@
 
 ## 这是什么
 
-### v1.1：为什么这套系统不会每天写成同一篇
+### v1.3.0：为什么这套系统不会每天写成同一篇
 
 它不是“给四个人各换一个名字”的文案模板，而是一套有差异化闸门的内容生产线：
 
@@ -24,6 +24,7 @@
 - **动态场景**：账号不绑定工位、饭局、卧室或厨房；场景由当日热点、人物动作和冲突现场生成；
 - **AI 痕迹复审**：删除“首先/其次/最后/因此/总的来说”等模板连接词，拒绝空泛鸡汤和统一励志收尾；
 - **可发布交付**：抖音六图逐格文案、生图提示词和模拟抖音 HTML 预览一起交付。
+- **互动优先**：每条内容先过停留、完播、点赞、评论和关注理由五道互动门，再进入种草或转化承接。
 
 一句话判断标准：删掉账号名后，如果四条内容还能互换发布，这批内容就不合格，必须换内容支柱和冲突重写。
 
@@ -258,6 +259,7 @@ python scripts/validate_package.py
 ```text
 wuxing-nutrition-four-account-content/
 ├── SKILL.md                        # 技能主文件：路由、工作流、角度门、终检
+├── CHANGELOG.md                    # 版本变更记录
 ├── agents/
 │   └── openai.yaml                 # Agent 接口配置
 ├── references/
@@ -268,6 +270,16 @@ wuxing-nutrition-four-account-content/
 │   └── douyin-6grid-image-prompts.md # 抖音六图图文配套生图提示词骨架（四账号强差异化画风）
 └── scripts/
     └── validate_package.py         # 包结构校验脚本
+```
+
+## 版本与校验
+
+当前版本：`1.3.0`。变更详情见 [CHANGELOG.md](CHANGELOG.md)。
+
+发布前运行：
+
+```bash
+python scripts/validate_package.py
 ```
 
 ---
