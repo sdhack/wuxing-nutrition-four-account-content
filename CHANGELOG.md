@@ -6,6 +6,13 @@
 
 - 后续变更记录于此区块，发布新版本时移入对应版本号。
 
+## [1.3.1] - 2026-08-24
+
+### Changed
+
+- 将抖音六图外部封面和六图总图的整体生图比例从 1:1 更新为 3:4。
+- 保持六图内部 2×3 组织方式及每个竖版宫格 9:16 比例不变。
+
 ## [1.3.0] - 2026-08-24
 
 ### Added
@@ -33,7 +40,8 @@
 - 增加四账号差异化内容支柱、真人生活化表达和批次终检规则。
 - 增加抖音六图图文的连续场景、生图提示词和平台输出约束。
 
-[Unreleased]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.3.1...HEAD
+[1.3.1]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.3.0...v1.3.1
 [1.3.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/releases/tag/v1.1.0
