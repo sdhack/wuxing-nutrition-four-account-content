@@ -218,3 +218,11 @@ Product Mention = prohibited
 6. 同批内容是否只是同一热点换人复述？
 
 任一项失败，重选角度或重写。
+
+## 版本同步
+
+任何 Agent 更新本技能时，必须同步递增 `agents/openai.yaml` 中 `interface.display_name` 的版本号。展示名格式固定为 `GM 中文用途 V版本号`；不得只更新技能内容而遗漏列表版本。
+
+## 文件编码
+
+技能内的文本文件必须使用 **UTF-8（无 BOM）** 保存。读取、生成或校验中文文件时，必须显式指定 UTF-8；在 Windows 上运行 Python 校验器时使用 `python -X utf8` 或设置 `PYTHONUTF8=1`，不得依赖系统默认 GBK 编码。
