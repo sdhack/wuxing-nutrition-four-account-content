@@ -1,7 +1,7 @@
 interface:
   display_name: "五行营养包四账号内容"
   short_description: "为四个真人IP生成差异化、多平台、合规的日更内容"
-  default_prompt: "Use $wuxing-nutrition-four-account-content to create today's persona-specific content for the requested platforms."
+  default_prompt: "使用 $wuxing-nutrition-four-account-content 为指定账号和平台生成今日内容。"
 
 policy:
   allow_implicit_invocation: true
