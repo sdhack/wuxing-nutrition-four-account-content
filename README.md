@@ -340,7 +340,7 @@ wuxing-nutrition-four-account-content/
 
 ## 版本与校验
 
-当前版本：`1.4.1`。变更详情见 [CHANGELOG.md](CHANGELOG.md)。
+当前版本：`1.4.5`。变更详情见 [CHANGELOG.md](CHANGELOG.md)，维护规则见 [MAINTENANCE.md](MAINTENANCE.md)。
 
 发布前运行：
 
