@@ -7,8 +7,15 @@
 ![Purpose](https://img.shields.io/badge/Purpose-Content%20·%20Seed%20·%20Sell-4ecdc4)
 ![Dependency](https://img.shields.io/badge/Dependency-master--copywriting-45b7d1)
 ![License](https://img.shields.io/badge/License-MIT-95a5a6)
+![Skill](https://img.shields.io/badge/Skill-V1.4.4-2563eb)
 
 ---
+
+## 内容系统的价值，是持续拉开“像不像同一个人”的距离
+
+四个账号共享同一业务背景，但不共享同一口吻、冲突、生活现场或结论。技能先让内容通过角度门与人设门，再根据平台重新组织表达，最后才讨论产品承接；这样可以减少批量生产时最常见的“同一篇文案换四个名字”问题。
+
+健康相关内容坚持证据优先和主张边界：没有来源的体验、疗效、数字与身份不编造；高风险主张不因文案形式改变而放宽。适合长期内容运营，不替代医学、营养或法律专业判断。
 
 ## 关于本技能
 
