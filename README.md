@@ -292,7 +292,7 @@ Nano Banana Pro 的整图比例与单图比例是两层约束，不能混为一�
 
 ```bash
 # 克隆到技能目录（示例）
-git clone https://github.com/sdhack/wuxing-nutrition-four-account-content.git \
+git clone https://github.com/sdhack/gm-wuxing-nutrition-four-account-content.git \
   ~/.trae-cn/skills/wuxing-nutrition-four-account-content
 ```
 
@@ -340,7 +340,7 @@ wuxing-nutrition-four-account-content/
 
 ## 版本与校验
 
-当前版本：`1.4.5`。变更详情见 [CHANGELOG.md](CHANGELOG.md)，维护规则见 [MAINTENANCE.md](MAINTENANCE.md)。
+当前版本：`1.4.6`。变更详情见 [CHANGELOG.md](CHANGELOG.md)，维护规则见 [MAINTENANCE.md](MAINTENANCE.md)。
 
 发布前运行：
 

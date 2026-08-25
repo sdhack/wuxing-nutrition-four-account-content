@@ -6,6 +6,12 @@
 
 - 后续变更记录于此区块，发布新版本时移入对应版本号。
 
+## [1.4.6] - 2026-08-25
+
+### Changed
+
+- GitHub 仓库迁移至 `gm-wuxing-nutrition-four-account-content`，同步更新安装地址与历史比较链接。
+
 ## [1.4.5] - 2026-08-25
 
 ### Fixed
@@ -123,8 +129,8 @@
 - 增加四账号差异化内容支柱、真人生活化表达和批次终检规则。
 - 增加抖音六图图文的连续场景、生图提示词和平台输出约束。
 
-[Unreleased]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.3.1...HEAD
-[1.3.1]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.3.0...v1.3.1
-[1.3.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.2.0...v1.3.0
-[1.2.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.1.0...v1.2.0
-[1.1.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/releases/tag/v1.1.0
+[Unreleased]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/compare/v1.3.1...HEAD
+[1.3.1]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/compare/v1.3.0...v1.3.1
+[1.3.0]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/compare/v1.2.0...v1.3.0
+[1.2.0]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/compare/v1.1.0...v1.2.0
+[1.1.0]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/releases/tag/v1.1.0
