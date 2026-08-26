@@ -3,19 +3,44 @@
 本文件记录 `wuxing-nutrition-four-account-content` 的可见行为和配套文件变化。
 
 ## [Unreleased]
-## 文档更新 - 2026-08-26
-
-- 新增统一 DISCLAIMER.md，明确法律、平台、隐私、版权和专业复核责任边界。
-- README 与 SKILL.md 增加免责声明入口，版本元数据同步递增。
-
 
 - 后续变更记录于此区块，发布新版本时移入对应版本号。
+
+## [1.6.0] - 2026-08-26
+
+### Changed
+
+- 生图版式彻底改为**每次生成即一张 9:16 竖版整图（page-native 单张整页）**，并完全按 `recurring-character-diary-comic` 技能的结构说明来：
+  - 删除旧版全部机械版式与裁剪规则：双条拼接（PART A/B 3:1 横条）、3:4 总图、2×3 均分、每格 1:2 居中、10% 裁剪安全距离、红色裁剪安全线、"裁成 9:16 单图"、六格各自成图、拼条/二次裁剪/多张成图。
+  - 新增"一次生成 = 一张 9:16 整页"约定：整页由 page-native 一次自洽求解（节拍排布、场景、人物、道具、边框、对白、调色、负空间一起生成），发布阅读顺序为页内 1→N。
+  - 节拍数改为按故事需要取 4—8 拍，不为凑页数添加事件；移除"固定 2×3 网格内的六格叙事权重"表述，改为"入口/中间/价值/终格"的叙事职责分层（非几何约束）。
+  - 结构体完全对照漫画技能：角色档案（身份契约卡）→ 故事与节拍契约 → 视觉任务契约 → page-native 提示词编译 → 生成路线 → 两轴 QA（契约保真 + 编排版式）→ 制品证据账本。仅保留一条比例约束：每次生成即一张 9:16 竖版整图。
+  - `SKILL.md` 输出段同步删除旧的 3:4 总图、2×3 均分、每格 1:2、10% 裁剪安全距离等规范，改为"每次只生成一张 9:16 竖版整图"。
+- 四账号提示词编译骨架从"六格剧情"改为"单张 9:16 整图"，仍沿用四账号强差异化身份契约卡与媒介基因。
+
+### Added
+
+- 新增统一 `DISCLAIMER.md`，明确法律、平台、隐私、版权和专业复核责任边界；`README.md` 与 `SKILL.md` 增加免责声明入口，版本元数据同步递增。
+
+## [1.5.0] - 2026-08-26
+
+### Changed
+
+- 参考 recurring-character-diary-comic 的漫画式视觉契约方法论，强化 `references/douyin-6grid-image-prompts.md` 生图提示词骨架，新增六层硬约束：
+  - 6.1 人物身份契约卡（`must_keep` / `may_vary` / `forbidden_drift`），为每个账号补充可观察、可判定的身份不变项与年龄正/负向锚点，把"不显老/无皱纹"等无效负面表述改写为正向年轻线索。
+  - 6.2 六格叙事权重（固定 2×3 网格内的节奏分层，第 1 格停留、第 2—4 格推进、第 5 格价值、第 6 格落点）。
+  - 6.3 方向性物件语义（看/读/用必须给出读取者、内容面朝向、阅读/操作侧与可见证据像素，同框共处不算在读）。
+  - 6.4 文字保真与去字回退（上屏简体中文逐字符比对，渲染不稳时改"无字图 + 确定性排版"）。
+  - 6.5 连续性 QA 清单（同一人、手部解剖、道具跨格追踪、透视一致、年轻线索全程存在、无外部标记）。
+  - 6.6 S0 / S1 / S2 分级（阻塞项 vs 排序候选，明确"提示词写了正确约束不等于证据"）。
+- 为四账号（阿凯 / 周叔 / 满满 / 兰姐）每套 PART A / PART B 提示词正文补充 `forbidden_drift` 拒收条款与"看起来像 N 岁上下"正向年龄锚点，并新增"方向性物件"字段。
+- 生成与验收硬要求由 5 条扩展为 9 条，纳入 S0/S1 阻塞、方向性证据、文字保真回退与生成后连续性 QA 验收。
 
 ## [1.4.6] - 2026-08-25
 
 ### Changed
 
-- GitHub 仓库迁移至 `gm-wuxing-nutrition-four-account-content`，同步更新安装地址与历史比较链接。
+- 规范仓库名与安装地址为 `wuxing-nutrition-four-account-content`，同步更新历史比较链接。
 
 ## [1.4.5] - 2026-08-25
 
@@ -134,8 +159,10 @@
 - 增加四账号差异化内容支柱、真人生活化表达和批次终检规则。
 - 增加抖音六图图文的连续场景、生图提示词和平台输出约束。
 
-[Unreleased]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/compare/v1.3.1...HEAD
-[1.3.1]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/compare/v1.3.0...v1.3.1
-[1.3.0]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/compare/v1.2.0...v1.3.0
-[1.2.0]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/compare/v1.1.0...v1.2.0
-[1.1.0]: https://github.com/sdhack/gm-wuxing-nutrition-four-account-content/releases/tag/v1.1.0
+[Unreleased]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.5.0...HEAD
+[1.6.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.5.0...v1.6.0
+[1.5.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.4.6...v1.5.0
+[1.3.1]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.3.0...v1.3.1
+[1.3.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.2.0...v1.3.0
+[1.2.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/compare/v1.1.0...v1.2.0
+[1.1.0]: https://github.com/sdhack/wuxing-nutrition-four-account-content/releases/tag/v1.1.0
