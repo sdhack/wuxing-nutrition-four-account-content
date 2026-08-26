@@ -3,6 +3,11 @@
 本文件记录 `wuxing-nutrition-four-account-content` 的可见行为和配套文件变化。
 
 ## [Unreleased]
+## 文档更新 - 2026-08-26
+
+- 新增统一 DISCLAIMER.md，明确法律、平台、隐私、版权和专业复核责任边界。
+- README 与 SKILL.md 增加免责声明入口，版本元数据同步递增。
+
 
 - 后续变更记录于此区块，发布新版本时移入对应版本号。
 

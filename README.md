@@ -360,3 +360,8 @@ python scripts/validate_package.py
 6. 同批内容是否只是同一热点换人复述？
 
 任一项失败，重选角度或重写。
+
+
+## 免责声明
+
+使用本项目/技能前必须阅读仓库根目录的 [DISCLAIMER.md](DISCLAIMER.md)。使用者自行承担输入、输出、数据处理和发布责任。
