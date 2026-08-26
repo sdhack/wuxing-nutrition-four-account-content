@@ -7,7 +7,7 @@
 ![Purpose](https://img.shields.io/badge/Purpose-Content%20·%20Seed%20·%20Sell-4ecdc4)
 ![Dependency](https://img.shields.io/badge/Dependency-master--copywriting-45b7d1)
 ![License](https://img.shields.io/badge/License-MIT-95a5a6)
-![Skill](https://img.shields.io/badge/Skill-V1.9.0-2563eb)
+![Skill](https://img.shields.io/badge/Skill-V1.11.0-2563eb)
 
 ---
 
@@ -291,7 +291,7 @@ wuxing-nutrition-four-account-content/
 
 ## 版本与校验
 
-当前版本：`V1.9.0`。变更详情见 [CHANGELOG.md](CHANGELOG.md)，维护规则见 [MAINTENANCE.md](MAINTENANCE.md)。
+当前版本：`V1.11.0`。变更详情见 [CHANGELOG.md](CHANGELOG.md)，维护规则见 [MAINTENANCE.md](MAINTENANCE.md)。
 
 发布前运行：
 
