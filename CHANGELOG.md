@@ -6,6 +6,16 @@
 
 - 后续变更记录于此区块，发布新版本时移入对应版本号。
 
+## [1.9.0] - 2026-08-26
+
+### Removed
+
+- **删除技能内全部生图提示词内容**：删除 `references/douyin-6grid-image-prompts.md`（抖音六图配套生图提示词骨架与四账号差异化画风落地）。
+- `SKILL.md`「按需加载」移除 douyin 生图提示词文件要求；「工作流」第 8 步改写为不再依赖生图提示词文件，聚焦六格文案与逐格画面组织；「输出」删除"每个账号必须附配套生图提示词 / 每次生成一张 9:16 竖版整图 / 图片文字与生图提示词分离"三条交付约定。
+- `scripts/validate_package.py` 的 `REQUIRED` 中移除 `references/douyin-6grid-image-prompts.md`，避免版本校验因文件缺失而失败。
+- 技能此后仅交付文案与逐格画面说明，不再生成配套生图提示词。
+- 版本号由 V1.8.0 递增至 V1.9.0，同步更新 `agents/openai.yaml`、`MAINTENANCE.md` 与 `README.md`。
+
 ## [1.8.0] - 2026-08-26
 
 ### Added

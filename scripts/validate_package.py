@@ -15,7 +15,6 @@ REQUIRED = (
     "references/daily-sop.md",
     "references/pain-and-claims.md",
     "references/platform-output.md",
-    "references/douyin-6grid-image-prompts.md",
     "scripts/validate_package.py",
 )
 
