@@ -1,6 +1,6 @@
 # 维护说明
 
-当前版本：`V1.6.0`。
+当前版本：`V1.8.0`。
 
 每次更新 `SKILL.md`、参考资料、脚本或 UI 元数据时，都必须递增版本、更新 `agents/openai.yaml` 的 `display_name`，并在 `CHANGELOG.md` 记录变更。展示名固定为 `GM 四账号内容创作 V版本号`。
 
