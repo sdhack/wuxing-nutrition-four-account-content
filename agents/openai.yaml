@@ -1,6 +1,6 @@
 # 版本维护：每次更新此技能时，必须同步提升下方 display_name 中的版本号。
 interface:
-  display_name: "GM 四账号内容创作 V1.12.0"
+  display_name: "GM 四账号内容创作 V1.13.0"
   short_description: "为四个真人IP生成差异化、多平台、合规的日更内容"
   default_prompt: "使用 $wuxing-nutrition-four-account-content 为指定账号和平台生成今日内容。"
 

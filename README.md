@@ -7,7 +7,7 @@
 ![Purpose](https://img.shields.io/badge/Purpose-Content%20·%20Seed%20·%20Sell-4ecdc4)
 ![Dependency](https://img.shields.io/badge/Dependency-master--copywriting-45b7d1)
 ![License](https://img.shields.io/badge/License-MIT-95a5a6)
-![Skill](https://img.shields.io/badge/Skill-V1.12.0-2563eb)
+![Skill](https://img.shields.io/badge/Skill-V1.13.0-2563eb)
 
 ---
 
@@ -25,7 +25,7 @@
 
 本技能的核心不是批量改写同一篇文案，而是让四个账号各自拥有不同的观察角度、叙事身份、生活场景和互动方式。内容生产以真实价值为基础，以停留、完播、点赞、评论、收藏、分享和关注为优先指标，产品承接必须建立在内容成立之后。
 
-在抖音六图任务中，技能负责交付逐格图文文案与画面说明，不生成配套生图提示词。
+在抖音六图任务中，技能负责交付逐格图文文案与画面说明；用户要配套生图提示词时，按 `references/image-prompt-contract.md` 契约提供。
 
 适用任务包括日更选题、热点结合、四账号批量创作、平台改写、口播脚本、六图图文、评论答疑、账号定位检查、内容复盘，以及在具备真实产品资料和授权主张时进行种草或卖货内容创作。
 
@@ -67,7 +67,7 @@
 | 🎯 痛点白名单 | 每条内容必须命中账号白名单痛点，热点连不上白名单就不进该账号 |
 | 📅 纯内容日更 SOP | 每日四主题 × 四平台 = 16 份成品，含选题卡、角度评分、内容组合与复盘 |
 | 📱 四平台原生输出 | 抖音 / 小红书 / 视频号 / 公众号，各自重新立题，独立模板 |
-| 🎨 抖音六图图文 | 四账号各营造强差异化叙事视角；六格文案与逐格画面说明按账号人设、连续场景与批次差异化规则交付，不生成配套生图提示词 |
+| 🎨 抖音六图图文 | 四账号各营造强差异化叙事视角；六格文案与逐格画面说明按账号人设、连续场景与批次差异化规则交付，配套生图提示词按 `references/image-prompt-contract.md` 契约提供 |
 | 🔎 事实入口优先硬门 | 命题先讲可核验的客观事实（新闻/政策/官方行动/权威数据），再落到人物判断；个人感悟只作落点不作命题，事实按"已确认事实/趋势观察"分级 |
 | 🛡️ 健康品类边界 | 信息权限分级 + 高风险边界清单 + 纯内容表达红线 |
 | 🔗 组合 master-copywriting | 文案决策、主张权限、合规门与 CTA 收口全部交给主技能 |
@@ -284,14 +284,15 @@ wuxing-nutrition-four-account-content/
 │   ├── accounts.md                 # 四账号真人 IP 档案与差异化底线
 │   ├── pain-and-claims.md          # 痛点白名单与健康内容边界
 │   ├── daily-sop.md                # 纯内容日更 SOP
-│   └── platform-output.md          # 四平台输出规范
+│   ├── platform-output.md          # 四平台输出规范
+│   └── image-prompt-contract.md    # 抖音图文生图提示词编写契约（详细版·锁定）
 └── scripts/
     └── validate_package.py         # 包结构校验脚本
 ```
 
 ## 版本与校验
 
-当前版本：`V1.12.0`。变更详情见 [CHANGELOG.md](CHANGELOG.md)，维护规则见 [MAINTENANCE.md](MAINTENANCE.md)。
+当前版本：`V1.13.0`。变更详情见 [CHANGELOG.md](CHANGELOG.md)，维护规则见 [MAINTENANCE.md](MAINTENANCE.md)。
 
 发布前运行：
 
